@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Utilidades</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">PROJETO INTEGRADOR — ETAPA FINAL</span>
+            <h1>Central de Utilidades Web</h1>
+            <p>Ferramentas práticas e interativas para o seu dia a dia.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="grid-ferramentas">
+            
+            <!-- FERRAMENTA 1: Calculadora de Descontos -->
+            <article class="card card-desconto">
+                <div class="card-header">
+                    <div class="card-icon">🏷️</div>
+                    <h3>Calculadora de Descontos</h3>
+                </div>
+                <div class="form-group">
+                    <label for="desc-preco">Preço Original (R$):</label>
+                    <input type="number" id="desc-preco" placeholder="Ex: 200.00" step="0.01" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="desc-percentual">Desconto (%):</label>
+                    <input type="number" id="desc-percentual" placeholder="Ex: 15" min="0" max="100">
+                </div>
+                <button id="btn-desconto">Calcular Desconto</button>
+                
+                <div id="res-desconto" class="resultado-box hidden"></div>
+            </article>
+
+            <!-- FERRAMENTA 2: Calculadora de Parcelas -->
+            <article class="card card-parcela">
+                <div class="card-header">
+                    <div class="card-icon">💳</div>
+                    <h3>Calculadora de Parcelas</h3>
+                </div>
+                <div class="form-group">
+                    <label for="parc-total">Valor Total da Compra (R$):</label>
+                    <input type="number" id="parc-total" placeholder="Ex: 1200.00" step="0.01" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="parc-qtd">Quantidade de Parcelas:</label>
+                    <input type="number" id="parc-qtd" placeholder="Ex: 6" min="1">
+                </div>
+                <button id="btn-parcela">Calcular Parcelas</button>
+                
+                <div id="res-parcela" class="resultado-box hidden"></div>
+            </article>
+
+            <!-- FERRAMENTA 3: Simulador de Investimentos -->
+            <article class="card card-investimento">
+                <div class="card-header">
+                    <div class="card-icon">📈</div>
+                    <h3>Simulador de Investimentos</h3>
+                </div>
+                <div class="form-group">
+                    <label for="inv-inicial">Investimento Inicial (R$):</label>
+                    <input type="number" id="inv-inicial" placeholder="Ex: 1000.00" step="0.01" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="inv-aporte">Aporte Mensal (R$):</label>
+                    <input type="number" id="inv-aporte" placeholder="Ex: 200.00" step="0.01" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="inv-taxa">Taxa Rendimento Mensal (%):</label>
+                    <input type="number" id="inv-taxa" placeholder="Ex: 1.0" step="0.01" min="0">
+                </div>
+                <div class="form-group">
+                    <label for="inv-meses">Período (Meses):</label>
+                    <input type="number" id="inv-meses" placeholder="Ex: 12" min="1">
+                </div>
+                <button id="btn-investimento">Simular Investimento</button>
+                
+                <div id="res-investimento" class="resultado-box hidden"></div>
+            </article>
+
+            <!-- FERRAMENTA 4: Divisor de Despesas (Divergente e Dinâmico) -->
+            <article class="card card-despesas card-large">
+                <div class="card-header">
+                    <div class="card-icon">🍕</div>
+                    <h3>Divisor de Despesas Interativo</h3>
+                </div>
+                
+                <div class="divisor-inputs">
+                    <div class="form-inline">
+                        <input type="text" id="desp-desc" placeholder="Descrição (ex: Almoço)">
+                        <input type="number" id="desp-valor" placeholder="Valor (R$)" step="0.01" min="0">
+                        <button id="btn-add-despesa" class="btn-secundario">+ Adicionar</button>
+                    </div>
+                </div>
+
+                <!-- Tabela dinâmica de despesas na página -->
+                <div class="lista-despesas-container">
+                    <h4>Lista de Despesas Cadastradas:</h4>
+                    <ul id="lista-despesas" class="lista-despesas">
+                        <li class="empty-item">Nenhuma despesa cadastrada até o momento.</li>
+                    </ul>
+                </div>
+
+                <div class="form-group margin-top">
+                    <label for="desp-pessoas">Quantidade de Pessoas:</label>
+                    <input type="number" id="desp-pessoas" placeholder="Ex: 4" min="1" value="1">
+                </div>
+
+                <button id="btn-dividir">Dividir Conta</button>
+
+                <div id="res-despesas" class="resultado-box hidden"></div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 • Central de Utilidades Web — Instituto Federal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
